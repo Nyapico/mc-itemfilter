@@ -1,0 +1,14 @@
+name: domitemfilter
+version: '0.1.0'
+main: net.domcraft.domitemfilter.DomItemFilter
+api-version: '1.21'
+depend: [domsettings]
+loadbefore: []
+commands:
+  filter:
+    description: このサーバーの不要素材フィルター
+    usage: /filter [on|off]
+    permission: domitemfilter.use
+permissions:
+  domitemfilter.use:
+    default: true

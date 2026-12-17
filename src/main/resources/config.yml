@@ -1,0 +1,9 @@
+# 正設定でも既定停止。検証完了前に値だけ変えて公開しない。
+# Main/hub/Sigenで異なる安定したIDを設定。共有DBでも個人ON/OFFを混同しない。
+server-id: unconfigured
+deletion-enabled: false
+verification:
+  # 実Jar・順序・保護APIを独立検証後に記録する。Runtime表示だけで確認済みにしない。
+  handler-fingerprint: ''
+  block-origin-confirmed: false
+  pickup-quantity-confirmed: false
